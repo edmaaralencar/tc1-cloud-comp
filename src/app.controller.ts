@@ -6,4 +6,9 @@ export class AppController {
   getHello(): string {
     return 'UP';
   }
+
+  @Get('')
+  getHelloWorld(): string {
+    return 'Hello World!';
+  }
 }
